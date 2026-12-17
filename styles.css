@@ -137,6 +137,9 @@ section.project:last-of-type{ border-bottom:none; }
 /* Diagrams/plots — show full image, no cropping */
 .figure.contain img{ object-fit:contain; background:#111; }
 
+/* Renders on white — show whole image on a light panel */
+.figure.light img{ height:auto; object-fit:contain; background:#fff; }
+
 /* Uncropped photos in one row; set --ar (width/height) per figure so heights match */
 .figure-row{ display:flex; gap:14px; margin-top:32px; align-items:flex-start; }
 .figure-row .figure{ flex:var(--ar) 1 0; min-width:0; }
